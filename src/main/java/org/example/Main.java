@@ -88,6 +88,7 @@ public class Main {
             );
         } // the stack frame is popped automatically
 
+
         // Make the OpenGL context current
         glfwMakeContextCurrent(window);
         // Enable v-sync
